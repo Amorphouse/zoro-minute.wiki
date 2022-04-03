@@ -11,3 +11,5 @@ Welcome to the zoro-minute wiki!
 [Swift で正規表現](https://yamatooo.blog/entry/2020/11/25/083000)
 
 [【Swift】Dateの王道 【日付】](https://qiita.com/rinov/items/bff12e9ea1251e895306)
+
+[Swiftで日付の経過日数を計算する](https://qiita.com/takehilo/items/cd60639c90ff5cbba8ad)
