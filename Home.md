@@ -9,3 +9,5 @@ Welcome to the zoro-minute wiki!
 [Swiftで日付・時刻の要素を取得する方法(年月日・時分秒)](https://swift.tecc0.com/?p=175)
 
 [Swift で正規表現](https://yamatooo.blog/entry/2020/11/25/083000)
+
+[【Swift】Dateの王道 【日付】](https://qiita.com/rinov/items/bff12e9ea1251e895306)
